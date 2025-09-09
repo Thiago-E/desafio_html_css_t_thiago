@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+@font-face{
+    font-family: ShadowIntoLight;
+    src: url(../font/ShadowsIntoLight-Regular.ttf);
+}
+
+main {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #673AB7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+form > h1{
+    color: #9575CD;
+    font-size: 30px;
+    font-family:ShadowIntoLight;
+}
+
+
+
+#formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    border-radius: 5px;
+    width: 600px;
+    height: 500px;
+    background-color: #ffff;
+}
+
+.botao-calcular{
+    width: 450px;
+    height: 30px;
+    background-color: #9575CD;
+    color: #ffff;
+}
+
+
+.P-nome, .S-nome, #Selecionar{
+    width: 450px;
+    height: 30px;  
+    font-family:ShadowIntoLight;
+    font-size: medium; 
+}
+
+h3{
+    font-family:ShadowIntoLight;
+
+}
